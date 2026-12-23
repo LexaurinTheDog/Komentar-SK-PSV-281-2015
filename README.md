@@ -2,7 +2,7 @@
 
 Odborný komentár k slovenskému zákonu o štátnej službe profesionálnych vojakov — základnému predpisu upravujúcemu vznik, zmeny a zánik štátnej služby profesionálnych vojakov ozbrojených síl Slovenskej republiky, hodnostné a funkčné zaradenie, prípravu a vzdelávanie, platové náležitosti a stabilizačný príspevok, služobný čas a dovolenku, vojenské vyznamenania a kázeňskú zodpovednosť, ako aj sociálne zabezpečenie profesionálnych vojakov. Zákon nadobudol účinnosť 1. januára 2016. Komentár pokrýva Čl. I (§ 1 – § 237, vrátane písmenných vsuviek) — **269 paragrafových jednotiek**.
 
-Konsolidované znenie účinné od **1. 7. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/).
+Konsolidované znenie účinné od **1. 7. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2015/281/20260701.html). Komentár bol aktualizovaný na znenie účinné od 1. 7. 2026; prepracované boli ustanovenia § 106a a § 194. Ku dňu aktualizácie (23. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie zákona.
 
 ## Obsah
 

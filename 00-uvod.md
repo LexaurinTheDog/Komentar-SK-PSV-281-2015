@@ -4,12 +4,12 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 7. 2026**). Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2015/281/20260701.html) (znenie účinné od **1. 7. 2026**). Komentár bol aktualizovaný na znenie účinné od 1. 7. 2026; prepracované boli ustanovenia § 106a a § 194. Ku dňu aktualizácie (23. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie zákona. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
 
 ## Základné údaje
 
 - **Číslo:** 281/2015 Z. z., **Účinnosť od:** 1. januára 2016
-- **Konsolidované znenie k:** 1. 7. 2026, **Zdroj:** [slov-lex.sk](https://www.slov-lex.sk/)
+- **Konsolidované znenie k:** 1. 7. 2026, **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2015/281/20260701.html)
 
 ## Metóda
 
