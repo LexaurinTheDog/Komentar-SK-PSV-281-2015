@@ -73,6 +73,15 @@ Odsek 4 upravuje dôvody prepustenia z krátkodobej štátnej služby, ktoré ko
 
 Odsek 7 predstavuje výnimočný korekčný mechanizmus, ktorý umožňuje neuplatniť inak obligatórne dôvody prepustenia podľa odseku 1 v osobitne odôvodnených prípadoch, ak s tým súhlasí samotný profesionálny vojak a ak minister obrany udelí súhlas na ponechanie vojaka v štátnej službe. Ide o poistku proti tvrdosti automatizmu obligatórnych dôvodov v prípadoch, keď by bolo prepustenie z hľadiska záujmov ozbrojených síl alebo samotného vojaka nežiaduce - napríklad pri vojakoch s výnimočnou odbornou hodnotou, ktorých strata by znamenala neprimeranú ujmu na bojaschopnosti alebo odbornej kontinuite útvaru. Zákon pritom rozlišuje dôsledky podľa toho, či sa výnimka týka aj dôvodu zdravotnej nespôsobilosti podľa odseku 1 písmena b) - v takom prípade musí byť vojak ustanovený do funkcie, ktorej výkon nie je na ujmu jeho zdravia, čo zdôrazňuje, že ani výnimka udelená ministrom nemôže ísť na úkor zdravia vojaka.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/76/2025](https://obcan.justice.sk/content/public/item/8df24188-940f-428c-a940-7933bc4fdf4b) — 25. 3. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-76-2025.md)
+  > „Kasačný súd považuje za splnené materiálne predpoklady väzby medzi rozhodnutiami v tom zmysle, že rozhodnutie o prepustení podľa § 83 ods. 1 písm. h) zákona č. 281/2015 Z. z. vyžaduje popri dosiahnutí maximálnej doby štátnej služby aj právne relevantný záver, že profesionálny vojak nebol vymenovaný do stálej štátnej služby. Ak služobný orgán v odôvodnení napadnutého personálneho rozkazu vychádzal zo skôr vydaného personálneho rozkazu o zamietnutí žiadosti o vymenovanie do stálej štátnej služby, ide o podkladový akt, ktorý je pre napadnuté rozhodnutie významný v skutkovej aj právnej rovine a v tom zmysle záväzný.“
+- *NSS SR* [10Sžk/8/2020](https://obcan.justice.sk/content/public/item/fe3d47b5-ad7c-4265-9d36-bcc06b6cd733) — 30. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-8-2020.md)
+  > „Z tohto ustanovenia je zrejmé, že právo služobného úradu uvažovať nad prepustením vojaka vzniká až potom, čo bolo ukončené služobné hodnotenie za druhý rok a v ňom (rovnako ako v predošlom roku) dosiahol profesionálny vojak uspokojivé výsledky. Takéto právo nemôže vzniknúť už po prvom roku s uspokojivým hodnotením, v dôsledku čoho služobný úrad nemôže po prvom roku uvažovať nad možnosťou prepustenia profesionálneho vojaka.“
+  >
+  > „Samotné ustanovenie § 83 ods. 5 zákona č. 281/2015 Z. z. neustanovuje žiadne hľadiská, ktorými by sa mal služobný úrad spravovať pri rozhodovaní o prepustení profesionálneho vojaka. … Uvedené pravidlá treba považovať za „hľadiská ustanovené zákonom“ v zmysle § 27 ods. 2 SSP a úlohou správneho súdu je preskúmať, či rozhodnutie o prepustení nebolo vydané v rozpore s citovanými ustanoveniami.“
+
 ### § 84
 
 **Doslovné znenie:**
@@ -302,6 +311,14 @@ Odseky 8 až 10 upravujú procesné záruky doručovania a oboznamovania - vojak
 
 Odseky 14 až 17 upravujú osobitné situácie súvisiace s dodatočnými zmenami personálneho rozkazu - potrebu vydať rozkaz o skončení personálneho opatrenia, ak pôvodný rozkaz neurčoval dobu trvania (odsek 14), možnosť zmeny alebo zrušenia rozkazu pri nastúpení nových skutočností (odsek 15), automatické zrušenie rozkazu o prepustení pre dosiahnutie maximálnej doby štátnej služby v prípade následného vymenovania do stálej štátnej služby (odsek 16, ktorý rieši kolíziu medzi dvoma súbežne prebiehajúcimi konaniami) a napokon opravu zrejmých chýb v písaní a počítaní (odsek 17), čo je obdobou inštitútu opravy zrejmých nesprávností známeho zo správneho a súdneho konania.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/132/2023](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f) — 30. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-132-2023.md)
+  > „Z citovaného ustanovenia tak vyplýva, že prieskum tohto personálneho rozkazu je výslovne vylúčený, a tak ho súdy v súlade s cit. § 7 písm. h) SSP nepreskúmavajú. … Odoprenie súdnej ochrany vo veciach prieskumu rozhodnutí orgánov verejnej správy je tak možné vylúčiť, ak to ustanoví zákon, čo sa v tomto prípade stalo už citovaným ustanovením § 91 ods. 10 zákona č. 281/2015 Z. z.“
+  >
+  > „V prerokúvanej veci kasačný súd konštatuje, že vylúčenie dotknutého personálneho rozkazu spod súdneho prieskumu je výslovne ustanovené v cit. § 91 ods. 10 zákona č. 281/ 2015 Z. z., takže prvá podmienka testu z veci Vilho Eskelinen je splnená.“
+  *Poznámka:* Výluku zo súdneho prieskumu, ktorú rozhodnutie uvádza ako § 91 ods. 10, obsahuje v aktuálnom znení § 91 ods. 12.
+
 ### § 92
 
 Začatie konania o prepustení
@@ -326,6 +343,13 @@ Paragraf 92 upravuje procesnú fázu začatia konania o prepustení, ktoré pred
 Odsek 2 presne určuje okamih začatia konania pre jednotlivé kategórie dôvodov, čo má zásadný praktický význam pre plynutie lehôt na rozhodnutie podľa § 94 - pri žiadostiach vojaka (písmeno a) a pri žiadosti o skrátenie dohodnutej doby (písmeno b) je rozhodujúci deň doručenia žiadosti služobnému úradu, pri prepustení z dôvodu nezlučiteľnej funkcie podľa § 84 (písmeno c) je rozhodujúci deň zvolenia, poverenia alebo vymenovania do takej funkcie, pri návrhu veliteľa na prepustenie podľa § 93 (písmeno d) je rozhodujúci deň doručenia návrhu služobnému úradu, a napokon v ostatných prípadoch, keď konanie iniciuje sám služobný úrad bez formálneho podnetu (písmeno e), je rozhodujúci deň, keď služobný úrad dôvod na prepustenie zistil. Odsek 3 zakotvuje informačnú povinnosť služobného úradu voči vojakovi a jeho veliteľovi o začatí konania, čo je základnou procesnou zárukou práva vojaka brániť sa a vyjadriť sa k veci.
 
 Odsek 4 rieši osobitnú situáciu opakovaného alebo nadväzujúceho konania - ak konanie o prepustení z niektorých taxatívne vymenovaných "mäkších" dôvodov (organizačná zmena, zaradenie do zálohy, dosiahnutie limitov doby služby, žiadosť o výsluhový dôchodok) neviedlo k skončeniu služobného pomeru, môže sa začať úplne nové konanie o prepustení, ak medzičasom nastanú iné, spravidla závažnejšie dôvody (napríklad sankčné dôvody podľa § 83 ods. 1 písm. b) až f), k), n), o) a q) alebo fakultatívne dôvody podľa § 83 ods. 5 písm. b) až k), prípadne dôvod podľa § 84). Táto úprava zabezpečuje, že neúspešné alebo bezpredmetné pôvodné konanie nebráni služobnému úradu reagovať na nové skutočnosti zakladajúce samostatný a odlišný dôvod prepustenia.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Asan/12/2019](https://www.nsud.sk/data/att/b1e/515810.8935b0.pdf) — 4. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Asan-12-2019.md)
+  > „Pokiaľ ide o rozhodujúcu právnu úpravu, ktorú bolo potrebné v danom prípade aplikovať, Najvyšší súd Slovenskej republiky poukázal na znenie ustanovenia § 92 ods. 2 písm. d/ zákona č. 281/2015 Z.z., v zmysle ktorého je konanie o prepustení začaté dňom doručenia návrhu na prepustenie podľa § 93 ods. 1 služobnému úradu.“
+  >
+  > „Vzhľadom na skutočnosť, že konanie vo veci ukončenia služobného pomeru žalobcu bolo začaté dňa 18. januára 2016, t. j. za účinnosti zákona č. 281/2015 Z.z., Najvyšší súd Slovenskej republiky považuje postup správnych orgánov, aplikujúcich v danej veci ustanovenia zákona č. 281/2015 Z.z. za správny a súladný s ustanovením § 228 ods. 1 predmetného zákona.“
 
 ### § 93
 
@@ -354,6 +378,11 @@ Paragraf 93 podrobne upravuje procesný postup veliteľa pri spracovaní návrhu
 Odsek 2 ukladá veliteľovi povinnosť v rovnakých lehotách vojaka s návrhom preukázateľne oboznámiť a návrh odoslať služobnému úradu, čím sa zabezpečuje transparentnosť procesu voči dotknutému vojakovi ešte pred formálnym začatím konania na úrovni služobného úradu. Odsek 3 rieši osobitosť vojenských duchovných, u ktorých spracovanie návrhu na prepustenie vyžaduje aj súhlas príslušnej cirkevnej autority, čím sa opäť prejavuje rešpektovanie konfesijnej autonómie pri personálnych opatreniach týkajúcich sa duchovných. Odsek 4 vylučuje duplicitu procesných úkonov - ak konanie už bolo začaté iným spôsobom podľa § 92 ods. 2 písm. a) až c) a e) (teda žiadosťou vojaka, žiadosťou o skrátenie doby, alebo funkciou podľa § 84, prípadne zistením zo strany samotného služobného úradu), veliteľ už návrh nespracúva, pretože by to bolo nadbytočné.
 
 Odsek 5 zakotvuje všeobecnú súčinnostnú povinnosť veliteľa a garanta vojenskej odbornosti oznámiť služobnému úradu na jeho požiadanie akékoľvek skutočnosti významné pre konanie o prepustení, čím sa zabezpečuje, že služobný úrad má prístup k všetkým relevantným informáciám aj mimo formálneho návrhu. Odsek 6 napokon upravuje procesný postup pri dôvodoch prepustenia iniciovaných samotným vojakom - žiadosť o skrátenie dohodnutej doby a žiadosť o prepustenie z dôvodu splnenia podmienok výsluhového dôchodku sa podávajú priamo služobnému úradu, pričom zákon obmedzuje možnosť vzatia takej žiadosti späť len na prípady s písomným súhlasom vedúceho služobného úradu - toto obmedzenie chráni stabilitu personálneho plánovania služobného úradu, ktorý už mohol na základe podanej žiadosti podniknúť kroky smerujúce k obsadeniu uvoľňovanej funkcie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/160/2023](https://obcan.justice.sk/content/public/item/30ef96bc-111a-4435-bbbc-41582eb997b0) — 30. 7. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-160-2023.md)
+  > „Slovné spojenie „zistil dôvod“ nemožno automaticky stotožňovať so skutočnosťou, kedy došlo k spáchaniu skutku, nakoľko dôvod na prepustenie zo služobného pomeru profesionálneho vojaka musí byť dostatočne jasný a preukázaný, a teda vychádzajúci z dostatočného množstva informácií, na základe ktorých možno bezpečne ustáliť dôvod na prepustenie profesionálneho vojaka zo služobného pomeru. Nie vždy totiž už v čase spáchania skutku má veliteľ, navyše ako jediný subjekt oprávnený na spracovanie a podanie návrhu na prepustenie podľa § 93 ods. 1 písm. b/ zákona č. 281/ 2015 Z.z., k dispozícií z hľadiska kvalitatívneho také penzum informácií, ktoré mu nebránia spracovať a podať príslušný návrh.“
 
 ### § 94
 

@@ -97,6 +97,13 @@ Odsek 3 zakotvuje všeobecnú koreknú klauzulu súladu výkonu práv a povinnos
 
 *Vojenský ombudsman*
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [10Sžk/8/2020](https://obcan.justice.sk/content/public/item/fe3d47b5-ad7c-4265-9d36-bcc06b6cd733) — 30. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-10Sžk-8-2020.md)
+  > „Z citovaných ustanovení je zrejmé, že o priamej alebo nepriamej diskriminácii možno hovoriť vtedy, ak existuje rozdiel v (potenciálnom) zaobchádzaní s dvoma odlišnými osobami. Nemôže ísť teda o diskrimináciu, ak neexistuje iná osoba v porovnateľnom postavení ako osoba, ktorá bola údajne diskriminovaná, s ktorou sa alebo by sa zaobchádzalo odlišne. Z rovnakého predpokladu vychádza aj čl. 2 smernice Rady 2000/78/ES z 27. novembra 2000, ktorá ustanovuje všeobecný rámec pre rovnaké zaobchádzanie v zamestnaní a povolaní, na ktorej implementáciu slúži § 4 zákona č. 281/2015 Z. z. a zákon č. 365/2004 Z. z.“
+- *NSS SR* [6Ssk/5/2025](https://obcan.justice.sk/content/public/item/c67ca079-7cf5-4b88-9b26-58e60bdc5d40) — 21. 2. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-5-2025.md)
+  > „Najvyšší správny súd poukazuje na znenie § 11 ods. 2 zákona č. 365/2004 Z.z. antidiskriminačný zákon, v zmysle ktorého žalovaný je povinný preukázať, že neporušil zásadu rovnakého zaobchádzania, ak žalobca oznámi súdu skutočnosti, z ktorých možno dôvodne usudzovať, že k porušeniu zásady rovnakého zaobchádzania došlo. Tu treba upozorniť, že žalobcovi nestačí len poukázať na to, že bol diskriminovaný, ale musí predložiť skutočnosti, z ktorých možno dôvodne predpokladať, že došlo k porušeniu zásady rovnakého zaobchádzania, a až potom dôjde k prechodu povinnosti preukázať, že k diskriminácii nedošlo, na žalovaného.“
+
 ### § 4a
 
 **Doslovné znenie:**

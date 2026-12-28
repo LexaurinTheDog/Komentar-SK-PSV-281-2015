@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2015/281/20260701.html) (znenie účinné od **1. 7. 2026**). Komentár bol aktualizovaný na znenie účinné od 1. 7. 2026; prepracované boli ustanovenia § 106a a § 194. Ku dňu aktualizácie (23. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie zákona. Judikatúra bude doplnená neskôr, rovnako ako u sesterských komentárov na [github.com/LexaurinTheDog](https://github.com/LexaurinTheDog).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://static.slov-lex.sk/static/SK/ZZ/2015/281/20260701.html) (znenie účinné od **1. 7. 2026**). Komentár bol aktualizovaný na znenie účinné od 1. 7. 2026; prepracované boli ustanovenia § 106a a § 194. Ku dňu aktualizácie (23. 12. 2026) Slov-Lex neeviduje žiadne budúce znenie zákona. Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).
 
 ## Základné údaje
 

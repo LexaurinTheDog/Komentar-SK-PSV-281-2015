@@ -26,6 +26,13 @@ Odsek 2 spresňuje pojem vojenského cvičenia rozlíšením medzi intenzívnym 
 
 Kľúčovou garanciou pre vojaka je odsek 4, ktorý aj pri plnení úloh podľa odseku 1 zaručuje minimálny nepretržitý odpočinok v dĺžke šesť hodín v priebehu dvadsiatich štyroch hodín - ide o transpozíciu požiadaviek na ochranu zdravia pri práci, upravenú tak, aby zohľadňovala špecifiká vojenskej služby. Odsek 5 umožňuje tento odpočinok rozdeliť na dve časti len pri činnostiach podľa písmen a) až h), teda s výnimkou získavania kvalifikačných predpokladov (písmeno i) a služobnej cesty (písmeno j), kde sa predpokladá plynulejší priebeh služby. Odsek 6 predstavuje poistný mechanizmus pre prípad, že ani minimálny odpočinok nemožno z povahy úloh poskytnúť - vtedy vzniká nárok na rovnocenný náhradný odpočinok v najbližšom možnom termíne, čo zabezpečuje, že intenzita nasadenia nebude mať trvalý negatívny dopad na zdravie vojaka bez kompenzácie. Odsek 7 zveruje určenie začiatku a konca plnenia úloh veliteľovi, čo zodpovedá vojenskej hierarchii velenia a operačnej flexibilite, a odsek 8 deleguje podrobnosti o vyhlasovaní mimoriadnej udalosti na služobný predpis, teda na podzákonnú úpravu rezortu obrany.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/80/2023](https://obcan.justice.sk/content/public/item/85b4f588-c696-4038-a036-f898012f76a3) — 29. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-80-2023.md)
+  > „Na žalobcu sa tak vzťahoval odlišný režim, než u bežného profesionálneho vojaka nevyslaného mimo územia Slovenskej republiky. To zároveň podporuje aj samotný zákon, ktorý v § 106 ods. 1 výslovne uvádza, že ustanovenia § 103 až 105 vecne upravujúce rozvrhnutie služobného času (§ 103), plnenie služobných povinností nad určený služobný čas (§ 104), služobnú pohotovosť (§ 105) sa na profesionálneho vojaka nevzťahujú (okrem iného) aj počas plnenia úloh profesionálnym vojakom v rámci jeho vyslania mimo územia Slovenskej republiky podľa § 77 ods. 1 písm. a/ zákona č. 281/2015 Z. z.“
+  >
+  > „Možno sa stotožniť so záverom správnych orgánov, že služobný čas počas vyslania mimo územia Slovenskej republiky zahŕňa jednak reálny výkon štátnej služby, v rámci ktorého profesionálny vojak reálne vykonáva štátnu službu a je plne k dispozícií služobnému úradu, ako aj obdobie času mimo služby, kedy profesionálny vojak štátnu službu reálne nevykonáva, pričom vo vzťahu k jeho osobe môžu byť realizované zákonné inštitúty ako napríklad čerpanie dovolenky, osobného voľna a pod.“
+
 ### § 106a
 
 **Doslovné znenie:**

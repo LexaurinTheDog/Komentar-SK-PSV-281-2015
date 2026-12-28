@@ -388,6 +388,11 @@ Ustanovenie § 77 tvorí ústredný bod právnej úpravy zahraničných vyslaní
 
 Odsek 2 upravuje kvalitatívne odlišný, osobitný režim vyslania vojakov vyčlenených na plnenie úloh Vojenského spravodajstva, kde na rozdiel od odseku 1 rozhoduje priamo minister, a to na základe troch samostatných právnych titulov - v súlade s osobitným predpisom upravujúcim činnosť spravodajských služieb, na základe medzinárodnej zmluvy, alebo po dohode s Ministerstvom zahraničných vecí a európskych záležitostí pri vyslaní k zastupiteľským úradom alebo medzinárodným organizáciám. Táto odchýlka od štandardného mechanizmu (bez potreby rozhodnutia ústavného orgánu) zodpovedá špecifickej, utajovanej povahe spravodajskej činnosti, kde by transparentný ústavný proces schvaľovania vyslania mohol byť v rozpore so záujmom na utajení konkrétnych spravodajských operácií. Odsek 3 napokon podmieňuje vyslanie splnením kvalifikačných požiadaviek - pri vyslaniach podľa odseku 1 písm. a) a c) ide o požiadavky ustanovené osobitným predpisom, zatiaľ čo pri vyslaní podľa odseku 1 písm. b) (zastupovanie pri medzinárodných organizáciách) ide o požiadavky, ktoré stanoví služobný predpis - teda vnútorný predpis rezortu obrany.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/69/2023](https://obcan.justice.sk/content/public/item/8e818599-61a5-4832-be8e-5f9afb4187aa) — 28. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-69-2023.md)
+  > „Tunajší súd už v rozsudku sp. zn. 1 Asan 12/2020 dospel k právnemu záveru, že uvedené ustanovenie spája zákaz požitia alkoholických nápojov alternatívne s dvoma skutočnosťami: so služobným časom profesionálneho vojaka alebo s trvaním vyslania na plnenie úloh mimo územia Slovenskej republiky. Z výslovného rozlíšenia týchto dvoch skutočností vyplýva, že slovné spojenia „služobný čas“ a „počas vyslania na plnenie úloh mimo územia Slovenskej republiky“ nemôžu mať rovnaký obsah, ani rozsah. Vyslanie na plnenie úloh mimo územia Slovenskej republiky je samostatne upravené v tretej časti druhej hlavy („Zmeny v služobnom pomere“) deviatom oddiele („Plnenie úloh mimo územia Slovenskej republiky“) cit. zákona.“
+
 ### § 78
 
 **Doslovné znenie:**

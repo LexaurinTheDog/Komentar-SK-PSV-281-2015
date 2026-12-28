@@ -106,6 +106,13 @@ Odseky 8 a 9 sú z hľadiska ochrany osobných údajov kľúčové, pretože pre
 
 Napokon odsek 10 predstavuje výnimočný, na súhlas ministra viazaný mechanizmus, ktorý umožňuje v osobitne odôvodnených prípadoch prijať do štátnej služby aj občana nespĺňajúceho podmienky podľa písmen e) až p) odseku 1 - teda okrem trvalého pobytu, bezúhonnosti, spoľahlivosti, ovládania štátneho jazyka a ďalších materiálnych a procesných predpokladov. Nedotknuté však zostávajú základné podmienky podľa písmen a) až d), teda žiadosť, vek, spôsobilosť na právne úkony a štátne občianstvo, ktoré teda musia byť splnené vždy, bez výnimky. Táto výnimka sa v praxi uplatňuje typicky pri prijímaní špecialistov s výnimočnou odbornou kvalifikáciou, ktorých je z hľadiska záujmu ozbrojených síl žiaduce prijať aj napriek nesplneniu niektorej z bežne vyžadovaných podmienok.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/172/2025](https://obcan.justice.sk/content/public/item/dbd25cd7-0c30-4d22-b311-f1662dd36511) — 27. 5. 2026, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-172-2025.md)
+  > „Ustanovenie § 16 zákona č. 281/2015 Z. z. komplexne upravuje podmienky prijatia do štátnej služby. Jednou z týchto podmienok je podmienka spoľahlivosti, ktorá je v základnej rovine vyjadrená v ustanovení § 16 ods. 1 písm. g) cit. zákona. Následne ustanovenie § 16 ods. 5 cit. zákona pojmovo vymedzuje obsah „podmienky spoľahlivosti“, pričom ide o negatívne pojmové vymedzenie (dikcia „za spoľahlivého sa na účely tohto zákona nepovažuje občan“). Uvedená norma obsahuje výpočet právne významných skutočností, ktorých výskyt/existencia spôsobuje, že občan sa pre potreby § 16 ods. 1 písm. g) cit. zákona nepovažuje za spoľahlivého, ergo nespĺňa „podmienku spoľahlivosti“. Jedna z týchto právne významných skutočností [ktorých výpočet je z podstaty veci (keďže ide o obmedzenie práva občana) taxatívny] je vyjadrená v ustanovení § 16 ods. 5 písm. a) zákona č. 281/2015 Z. z.“
+- *NSS SR* [7Ssk/132/2023](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f) — 30. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-132-2023.md)
+  > „Ustanovenie § 16 ods. 7 zákona č. 281/2015 Z. z., na ktoré žalobkyňa poukazuje, predstavuje len rozšírenie požiadaviek spoľahlivosti pre profesionálneho vojaka, ktorý má vykonávať funkciu vo Vojenskom spravodajstve, nevyplýva však z neho, že by bola spoľahlivosť spojená len s výkonom takejto funkcie. Naopak, podľa § 16 ods. 1 písm. g) cit. zák. je spoľahlivosť všeobecným predpokladom vzniku služobného pomeru profesionálneho vojaka a aj predpokladom jeho trvania (porov. § 16 ods. 2 cit. zák.).“
+
 ### § 17
 
 **Doslovné znenie:**

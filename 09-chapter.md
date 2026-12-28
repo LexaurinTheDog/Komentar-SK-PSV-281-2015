@@ -484,6 +484,11 @@ Paragrafom 217 sa otvára piata, záverečná časť zákona obsahujúca spoloč
 
 Odsek 2 obsahuje užšie, cielené rozšírenie tohto odkazu o ustanovenia Zákonníka práce týkajúce sa pružného pracovného (služobného) času, výlučne pre vojakov vyčlenených na plnenie úloh Vojenského spravodajstva, čo odráža špecifickú organizáciu práce tejto spravodajskej zložky, kde môže byť vhodnejšie flexibilné rozvrhnutie služobného času než štandardný model. Odsek 3 rieši procesnú stránku vybavovania sťažností vo veciach výkonu štátnej služby (vrátane sťažností na porušenie zásady rovnakého zaobchádzania podľa § 4) odkazom na osobitný predpis upravujúci sťažnosti všeobecne, čím sa vyhýba duplicitnej úprave tejto prierezovej procesnej agendy. Odsek 4 napokon stanovuje dôležité procesné pravidlo týkajúce sa zániku práva z dôvodu márneho uplynutia lehoty (prekluzívne lehoty podľa § 93, 94 a 141) - na rozdiel od bežného premlčania, kde sa naň prihliada len na námietku, pri prekluzívnych lehotách sa na zánik práva prihliadne z úradnej moci, aj keď to žiadny z účastníkov konania nenamieta, čo zodpovedá prísnejšej právnej povahe prekluzívnych (na rozdiel od premlčacích) lehôt.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1KO/26/2020](https://www.nsud.sk/data/att/b3a/507228.762531.pdf) — 25. 11. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1KO-26-2020.md)
+  > „Táto potreba zasahuje až tak ďaleko, že tu nejde o modifikáciu súkromnoprávneho pomeru, ale o špecifický služobný pomer verejného práva podľa zákona č. 281/2015 Z. z. o štátnej službe profesionálnych vojakov a o zmene a doplnení niektorých zákonov. To potvrdzuje aj povaha právnej úpravy štátnej služby profesionálnych vojakov, ktorá má kódexový charakter a použitie Zákonníka práce je z prevažnej časti vylúčené (delegovaná pôsobnosť Zákonníka práce v zmysle ustanovenia § 1 ods. 2 v spojení s ustanovením § 217 ods. 1 zákona č. 281/2015 Z. z. o štátnej službe profesionálnych vojakov a o zmene a doplnení niektorých zákonov).“
+
 ### § 218
 
 Doručovanie

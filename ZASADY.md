@@ -1,0 +1,79 @@
+# Právne zásady a judikatúrne tézy — Komentár k zákonu č. 281/2015 Z. z., o štátnej službe profesionálnych vojakov
+
+> Tento súbor je aditívny prehľad právnych zásad a judikatúrnych téz vyťažených výhradne z miestnych prameňov tohto repozitára. Vychádza z priečinka [judikatura/](judikatura/README.md). Nezasahuje do výkladu v komentári a nič z neho nenahrádza.
+
+## Metóda
+
+Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených v priečinku `judikatura/`. Odkazy na verejné databázy slúžia výhradne na overenie identity prameňa. Citácia môže vyjadrovať všeobecnú právnu zásadu, ale aj užšie interpretačné alebo aplikačné pravidlo; jej dosah preto nemožno rozširovať nad rámec citovaného výroku a skutkového kontextu rozhodnutia.
+
+**Oficiálne znenie komentovaného predpisu:** [281/2015 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2015/281/)
+
+Vyťažených bolo 14 judikatúrnych téz z 11 miestnych rozhodnutí.
+
+## Prehľad podľa ustanovení
+
+### [§ 4](01-chapter.md)
+
+- *NSS SR* [10Sžk/8/2020](judikatura/NSS-SR-10Sžk-8-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/fe3d47b5-ad7c-4265-9d36-bcc06b6cd733)) — 30. 11. 2021, rozsudok, citovaná pasáž
+  > „Z citovaných ustanovení je zrejmé, že o priamej alebo nepriamej diskriminácii možno hovoriť vtedy, ak existuje rozdiel v (potenciálnom) zaobchádzaní s dvoma odlišnými osobami. Nemôže ísť teda o diskrimináciu, ak neexistuje iná osoba v porovnateľnom postavení ako osoba, ktorá bola údajne diskriminovaná, s ktorou sa alebo by sa zaobchádzalo odlišne. Z rovnakého predpokladu vychádza aj čl. 2 smernice Rady 2000/78/ES z 27. novembra 2000, ktorá ustanovuje všeobecný rámec pre rovnaké zaobchádzanie v zamestnaní a povolaní, na ktorej implementáciu slúži § 4 zákona č. 281/2015 Z. z. a zákon č. 365/2004 Z. z.“
+- *NSS SR* [6Ssk/5/2025](judikatura/NSS-SR-6Ssk-5-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/c67ca079-7cf5-4b88-9b26-58e60bdc5d40)) — 21. 2. 2025, rozsudok, citovaná pasáž
+  > „Najvyšší správny súd poukazuje na znenie § 11 ods. 2 zákona č. 365/2004 Z.z. antidiskriminačný zákon, v zmysle ktorého žalovaný je povinný preukázať, že neporušil zásadu rovnakého zaobchádzania, ak žalobca oznámi súdu skutočnosti, z ktorých možno dôvodne usudzovať, že k porušeniu zásady rovnakého zaobchádzania došlo. Tu treba upozorniť, že žalobcovi nestačí len poukázať na to, že bol diskriminovaný, ale musí predložiť skutočnosti, z ktorých možno dôvodne predpokladať, že došlo k porušeniu zásady rovnakého zaobchádzania, a až potom dôjde k prechodu povinnosti preukázať, že k diskriminácii nedošlo, na žalovaného.“
+
+### [§ 16](02-chapter.md)
+
+- *NSS SR* [6Ssk/172/2025](judikatura/NSS-SR-6Ssk-172-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/dbd25cd7-0c30-4d22-b311-f1662dd36511)) — 27. 5. 2026, rozsudok, citovaná pasáž
+  > „Ustanovenie § 16 zákona č. 281/2015 Z. z. komplexne upravuje podmienky prijatia do štátnej služby. Jednou z týchto podmienok je podmienka spoľahlivosti, ktorá je v základnej rovine vyjadrená v ustanovení § 16 ods. 1 písm. g) cit. zákona. Následne ustanovenie § 16 ods. 5 cit. zákona pojmovo vymedzuje obsah „podmienky spoľahlivosti“, pričom ide o negatívne pojmové vymedzenie (dikcia „za spoľahlivého sa na účely tohto zákona nepovažuje občan“). Uvedená norma obsahuje výpočet právne významných skutočností, ktorých výskyt/existencia spôsobuje, že občan sa pre potreby § 16 ods. 1 písm. g) cit. zákona nepovažuje za spoľahlivého, ergo nespĺňa „podmienku spoľahlivosti“. Jedna z týchto právne významných skutočností [ktorých výpočet je z podstaty veci (keďže ide o obmedzenie práva občana) taxatívny] je vyjadrená v ustanovení § 16 ods. 5 písm. a) zákona č. 281/2015 Z. z.“
+- *NSS SR* [7Ssk/132/2023](judikatura/NSS-SR-7Ssk-132-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f)) — 30. 4. 2024, uznesenie, citovaná pasáž
+  > „Ustanovenie § 16 ods. 7 zákona č. 281/2015 Z. z., na ktoré žalobkyňa poukazuje, predstavuje len rozšírenie požiadaviek spoľahlivosti pre profesionálneho vojaka, ktorý má vykonávať funkciu vo Vojenskom spravodajstve, nevyplýva však z neho, že by bola spoľahlivosť spojená len s výkonom takejto funkcie. Naopak, podľa § 16 ods. 1 písm. g) cit. zák. je spoľahlivosť všeobecným predpokladom vzniku služobného pomeru profesionálneho vojaka a aj predpokladom jeho trvania (porov. § 16 ods. 2 cit. zák.).“
+
+### [§ 77](04-chapter.md)
+
+- *NSS SR* [7Ssk/69/2023](judikatura/NSS-SR-7Ssk-69-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/8e818599-61a5-4832-be8e-5f9afb4187aa)) — 28. 5. 2024, rozsudok, citovaná pasáž
+  > „Tunajší súd už v rozsudku sp. zn. 1 Asan 12/2020 dospel k právnemu záveru, že uvedené ustanovenie spája zákaz požitia alkoholických nápojov alternatívne s dvoma skutočnosťami: so služobným časom profesionálneho vojaka alebo s trvaním vyslania na plnenie úloh mimo územia Slovenskej republiky. Z výslovného rozlíšenia týchto dvoch skutočností vyplýva, že slovné spojenia „služobný čas“ a „počas vyslania na plnenie úloh mimo územia Slovenskej republiky“ nemôžu mať rovnaký obsah, ani rozsah. Vyslanie na plnenie úloh mimo územia Slovenskej republiky je samostatne upravené v tretej časti druhej hlavy („Zmeny v služobnom pomere“) deviatom oddiele („Plnenie úloh mimo územia Slovenskej republiky“) cit. zákona.“
+
+### [§ 83](05-chapter.md)
+
+- *NSS SR* [6Ssk/76/2025](judikatura/NSS-SR-6Ssk-76-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/8df24188-940f-428c-a940-7933bc4fdf4b)) — 25. 3. 2026, rozsudok, citovaná pasáž
+  > „Kasačný súd považuje za splnené materiálne predpoklady väzby medzi rozhodnutiami v tom zmysle, že rozhodnutie o prepustení podľa § 83 ods. 1 písm. h) zákona č. 281/2015 Z. z. vyžaduje popri dosiahnutí maximálnej doby štátnej služby aj právne relevantný záver, že profesionálny vojak nebol vymenovaný do stálej štátnej služby. Ak služobný orgán v odôvodnení napadnutého personálneho rozkazu vychádzal zo skôr vydaného personálneho rozkazu o zamietnutí žiadosti o vymenovanie do stálej štátnej služby, ide o podkladový akt, ktorý je pre napadnuté rozhodnutie významný v skutkovej aj právnej rovine a v tom zmysle záväzný.“
+- *NSS SR* [10Sžk/8/2020](judikatura/NSS-SR-10Sžk-8-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/fe3d47b5-ad7c-4265-9d36-bcc06b6cd733)) — 30. 11. 2021, rozsudok, citovaná pasáž
+  > „Z tohto ustanovenia je zrejmé, že právo služobného úradu uvažovať nad prepustením vojaka vzniká až potom, čo bolo ukončené služobné hodnotenie za druhý rok a v ňom (rovnako ako v predošlom roku) dosiahol profesionálny vojak uspokojivé výsledky. Takéto právo nemôže vzniknúť už po prvom roku s uspokojivým hodnotením, v dôsledku čoho služobný úrad nemôže po prvom roku uvažovať nad možnosťou prepustenia profesionálneho vojaka.“
+  >
+  > „Samotné ustanovenie § 83 ods. 5 zákona č. 281/2015 Z. z. neustanovuje žiadne hľadiská, ktorými by sa mal služobný úrad spravovať pri rozhodovaní o prepustení profesionálneho vojaka. … Uvedené pravidlá treba považovať za „hľadiská ustanovené zákonom“ v zmysle § 27 ods. 2 SSP a úlohou správneho súdu je preskúmať, či rozhodnutie o prepustení nebolo vydané v rozpore s citovanými ustanoveniami.“
+
+### [§ 91](05-chapter.md)
+
+- *NSS SR* [7Ssk/132/2023](judikatura/NSS-SR-7Ssk-132-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f)) — 30. 4. 2024, uznesenie, citovaná pasáž
+  > „Z citovaného ustanovenia tak vyplýva, že prieskum tohto personálneho rozkazu je výslovne vylúčený, a tak ho súdy v súlade s cit. § 7 písm. h) SSP nepreskúmavajú. … Odoprenie súdnej ochrany vo veciach prieskumu rozhodnutí orgánov verejnej správy je tak možné vylúčiť, ak to ustanoví zákon, čo sa v tomto prípade stalo už citovaným ustanovením § 91 ods. 10 zákona č. 281/2015 Z. z.“
+  >
+  > „V prerokúvanej veci kasačný súd konštatuje, že vylúčenie dotknutého personálneho rozkazu spod súdneho prieskumu je výslovne ustanovené v cit. § 91 ods. 10 zákona č. 281/ 2015 Z. z., takže prvá podmienka testu z veci Vilho Eskelinen je splnená.“
+
+### [§ 92](05-chapter.md)
+
+- *NS SR* [4Asan/12/2019](judikatura/NS-SR-4Asan-12-2019.md) ([plný text](https://www.nsud.sk/data/att/b1e/515810.8935b0.pdf)) — 4. 2. 2020, rozsudok, citovaná pasáž
+  > „Pokiaľ ide o rozhodujúcu právnu úpravu, ktorú bolo potrebné v danom prípade aplikovať, Najvyšší súd Slovenskej republiky poukázal na znenie ustanovenia § 92 ods. 2 písm. d/ zákona č. 281/2015 Z.z., v zmysle ktorého je konanie o prepustení začaté dňom doručenia návrhu na prepustenie podľa § 93 ods. 1 služobnému úradu.“
+  >
+  > „Vzhľadom na skutočnosť, že konanie vo veci ukončenia služobného pomeru žalobcu bolo začaté dňa 18. januára 2016, t. j. za účinnosti zákona č. 281/2015 Z.z., Najvyšší súd Slovenskej republiky považuje postup správnych orgánov, aplikujúcich v danej veci ustanovenia zákona č. 281/2015 Z.z. za správny a súladný s ustanovením § 228 ods. 1 predmetného zákona.“
+
+### [§ 93](05-chapter.md)
+
+- *NSS SR* [6Ssk/160/2023](judikatura/NSS-SR-6Ssk-160-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/30ef96bc-111a-4435-bbbc-41582eb997b0)) — 30. 7. 2024, rozsudok, citovaná pasáž
+  > „Slovné spojenie „zistil dôvod“ nemožno automaticky stotožňovať so skutočnosťou, kedy došlo k spáchaniu skutku, nakoľko dôvod na prepustenie zo služobného pomeru profesionálneho vojaka musí byť dostatočne jasný a preukázaný, a teda vychádzajúci z dostatočného množstva informácií, na základe ktorých možno bezpečne ustáliť dôvod na prepustenie profesionálneho vojaka zo služobného pomeru. Nie vždy totiž už v čase spáchania skutku má veliteľ, navyše ako jediný subjekt oprávnený na spracovanie a podanie návrhu na prepustenie podľa § 93 ods. 1 písm. b/ zákona č. 281/ 2015 Z.z., k dispozícií z hľadiska kvalitatívneho také penzum informácií, ktoré mu nebránia spracovať a podať príslušný návrh.“
+
+### [§ 106](06-chapter.md)
+
+- *NSS SR* [6Ssk/80/2023](judikatura/NSS-SR-6Ssk-80-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/85b4f588-c696-4038-a036-f898012f76a3)) — 29. 5. 2024, rozsudok, citovaná pasáž
+  > „Na žalobcu sa tak vzťahoval odlišný režim, než u bežného profesionálneho vojaka nevyslaného mimo územia Slovenskej republiky. To zároveň podporuje aj samotný zákon, ktorý v § 106 ods. 1 výslovne uvádza, že ustanovenia § 103 až 105 vecne upravujúce rozvrhnutie služobného času (§ 103), plnenie služobných povinností nad určený služobný čas (§ 104), služobnú pohotovosť (§ 105) sa na profesionálneho vojaka nevzťahujú (okrem iného) aj počas plnenia úloh profesionálnym vojakom v rámci jeho vyslania mimo územia Slovenskej republiky podľa § 77 ods. 1 písm. a/ zákona č. 281/2015 Z. z.“
+  >
+  > „Možno sa stotožniť so záverom správnych orgánov, že služobný čas počas vyslania mimo územia Slovenskej republiky zahŕňa jednak reálny výkon štátnej služby, v rámci ktorého profesionálny vojak reálne vykonáva štátnu službu a je plne k dispozícií služobnému úradu, ako aj obdobie času mimo služby, kedy profesionálny vojak štátnu službu reálne nevykonáva, pričom vo vzťahu k jeho osobe môžu byť realizované zákonné inštitúty ako napríklad čerpanie dovolenky, osobného voľna a pod.“
+
+### [§ 134](07-chapter.md)
+
+- *NS SR* [4Asan/12/2019](judikatura/NS-SR-4Asan-12-2019.md) ([plný text](https://www.nsud.sk/data/att/b1e/515810.8935b0.pdf)) — 4. 2. 2020, rozsudok, citovaná pasáž
+  > „Najvyšší súd Slovenskej republiky zdôrazňuje, že zákon č. 281/2015 Z.z. a ani iný všeobecne záväzný právny predpis neustanovuje, že za porušenie povinnosti sa považuje nastúpenie a výkon služby iba pod vplyvom alkoholických nápojov. Prítomnosť alkoholu v krvi a v dychu môže byť spôsobená aj užitím liekov alebo iných požívatín obsahujúcich alkohol. Ak by aj správne orgány a súdy pripustili, že žalobca skonzumoval, resp. užil potraviny alebo látky, ktoré obsahujú alkohol, táto skutočnosť nezbavuje žalobcu zodpovednosti za porušenie služobnej povinnosti podľa § 134 ods. 2 písm. b/ zákona č. 281/2015 Z.z.“
+- *NSS SR* [7Ssk/68/2023](judikatura/NSS-SR-7Ssk-68-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/e0433faa-b329-48f8-a598-5c21079efb43)) — 28. 5. 2024, rozsudok, citovaná pasáž
+  > „Konštatuje teda, že zákaz podľa § 134 ods. 2 písm. c) zákona č. 281/2015 Z. z., teda zákaz požitia alkoholických nápojov počas vyslania na plnenie úloh mimo územia SR podľa § 77 ods. 1 písm. a) (čo je prípad žalobcu) sa vzťahuje na celú dobu vyslania, vrátane doby mimo služobného času (teda vrátane doby osobného voľna). 16. Ak teda vojak má túto základnú povinnosť nepožívať alkoholické nápoje počas celej doby vyslania mimo územia SR, rovnaká povinnosť ho zaťažuje aj čo sa týka podrobenia sa vyšetreniu na zistenie prítomnosti alkoholu v organizme. Uvedené vyplýva zo slovného spojenia v § 134 ods. 1 písm. n) zákona „v súvislosti s výkonom štátnej služby“, čo pri vojakovi vyslanom na plnenie úloh mimo územia SR znamená hocikedy počas vyslania.“
+
+### [§ 217](09-chapter.md)
+
+- *NS SR* [1KO/26/2020](judikatura/NS-SR-1KO-26-2020.md) ([plný text](https://www.nsud.sk/data/att/b3a/507228.762531.pdf)) — 25. 11. 2020, uznesenie, citovaná pasáž
+  > „Táto potreba zasahuje až tak ďaleko, že tu nejde o modifikáciu súkromnoprávneho pomeru, ale o špecifický služobný pomer verejného práva podľa zákona č. 281/2015 Z. z. o štátnej službe profesionálnych vojakov a o zmene a doplnení niektorých zákonov. To potvrdzuje aj povaha právnej úpravy štátnej služby profesionálnych vojakov, ktorá má kódexový charakter a použitie Zákonníka práce je z prevažnej časti vylúčené (delegovaná pôsobnosť Zákonníka práce v zmysle ustanovenia § 1 ods. 2 v spojení s ustanovením § 217 ods. 1 zákona č. 281/2015 Z. z. o štátnej službe profesionálnych vojakov a o zmene a doplnení niektorých zákonov).“

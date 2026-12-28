@@ -160,6 +160,13 @@ Odseky 4 až 7 obsahujú výnimky a delegačné ustanovenia. Veliteľ môže voj
 
 Majetkové priznanie
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Asan/12/2019](https://www.nsud.sk/data/att/b1e/515810.8935b0.pdf) — 4. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Asan-12-2019.md)
+  > „Najvyšší súd Slovenskej republiky zdôrazňuje, že zákon č. 281/2015 Z.z. a ani iný všeobecne záväzný právny predpis neustanovuje, že za porušenie povinnosti sa považuje nastúpenie a výkon služby iba pod vplyvom alkoholických nápojov. Prítomnosť alkoholu v krvi a v dychu môže byť spôsobená aj užitím liekov alebo iných požívatín obsahujúcich alkohol. Ak by aj správne orgány a súdy pripustili, že žalobca skonzumoval, resp. užil potraviny alebo látky, ktoré obsahujú alkohol, táto skutočnosť nezbavuje žalobcu zodpovednosti za porušenie služobnej povinnosti podľa § 134 ods. 2 písm. b/ zákona č. 281/2015 Z.z.“
+- *NSS SR* [7Ssk/68/2023](https://obcan.justice.sk/content/public/item/e0433faa-b329-48f8-a598-5c21079efb43) — 28. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-68-2023.md)
+  > „Konštatuje teda, že zákaz podľa § 134 ods. 2 písm. c) zákona č. 281/2015 Z. z., teda zákaz požitia alkoholických nápojov počas vyslania na plnenie úloh mimo územia SR podľa § 77 ods. 1 písm. a) (čo je prípad žalobcu) sa vzťahuje na celú dobu vyslania, vrátane doby mimo služobného času (teda vrátane doby osobného voľna). 16. Ak teda vojak má túto základnú povinnosť nepožívať alkoholické nápoje počas celej doby vyslania mimo územia SR, rovnaká povinnosť ho zaťažuje aj čo sa týka podrobenia sa vyšetreniu na zistenie prítomnosti alkoholu v organizme. Uvedené vyplýva zo slovného spojenia v § 134 ods. 1 písm. n) zákona „v súvislosti s výkonom štátnej služby“, čo pri vojakovi vyslanom na plnenie úloh mimo územia SR znamená hocikedy počas vyslania.“
+
 ### § 135
 
 **Doslovné znenie:**
