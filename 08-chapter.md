@@ -96,6 +96,11 @@ Odseky 3 a 4 upravujú časový moment vzniku nároku na hodnostný plat - pri �
 
 Odsek 7 napokon deleguje na služobný predpis konkretizáciu, ktoré funkcie a v akom percentuálnom rozsahu podliehajú zvýšeniu funkčnej tarify podľa odseku 2 - ide teda o typickú kombináciu zákonného rámca (hranica 50 %) a podzákonnej vykonávacej úpravy, ktorá umožňuje pružne reagovať na meniace sa organizačné a personálne potreby ozbrojených síl bez nutnosti zasahovať do textu zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/132/2023](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f) — 30. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-132-2023.md)
+  > „Ustanovenia § 156 až 165 zákona č. 281/2015 Z. z., ktoré upravujú platové pomery profesionálnych vojakov, nezaručujú žiaden osobitný plat pri vyčlenení na plnenie úloh Vojenského spravodajstva. Len ustanovenie § 157 ods. 2 a 4 pripúšťa v týchto prípadoch čiastočne odlišný postup pri zvýšení funkčnej tarify, nie však nárok naň.“
+
 ### § 157a
 
 **Doslovné znenie:**

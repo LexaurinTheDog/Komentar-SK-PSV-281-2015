@@ -224,6 +224,13 @@ Odsek 10 zavádza osobitnú bezpečnostnú poistku pre vyčlenenie do Vojenskéh
 
 Ôsmy diel zákona, otvárajúci sa § 72, upravuje personálnu zálohu a dočasné pozbavenie výkonu štátnej služby - teda inštitúty, ktoré riešia situáciu, keď profesionálny vojak z rôznych dôvodov (objektívnych aj sankčných) prechodne nevykonáva žiadnu konkrétnu funkciu, ale jeho služobný pomer naďalej trvá.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/132/2023](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f) — 30. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-132-2023.md)
+  > „Podľa § 91 ods. 1 písm. b) cit. zák. sa personálny rozkaz vydáva v právnych vzťahoch profesionálneho vojaka súvisiacich so zmenami v štátnej službe (okrem iného) podľa § 71. Zákon proti nim nepripúšťa odvolanie (§ 91 ods. 9 cit. zákona) a taktiež výslovne vylučuje ich prieskum súdmi (§ 91 ods. 10 cit. zákona).“
+  >
+  > „Vyčlenením na plnenie úloh Vojenského spravodajstva v zmysle § 71 zákona č. 281/2015 Z. z. sa potom práve určuje, ktorý zamestnanec bude tieto zásadné úlohy v prospech Slovenskej republiky plniť. Ich plnenie si vyžaduje osobitné puto dôvery a loajality medzi štátom a osobou, ktorá ich vykonáva. Skončením vyčlenenia sa potom zamestnancovi odníma ich plnenie. Vyčlenenie a jeho zrušenie sa tak týka priamo výkonu verejnej moci a osobitného puta, v dôsledku čoho je splnená aj druhá podmienka testu veci Vilho Eskelinen (porov. podobne rozhodnutie ESĽP z 18. novembra 2014, Spulis a Vaškevičs proti Litve, sťažnosť č. 2631/10 a 12253/10).“
+
 ### § 72
 
 **Doslovné znenie:**

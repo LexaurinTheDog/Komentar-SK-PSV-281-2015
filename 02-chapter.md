@@ -362,6 +362,12 @@ Paragraf 26 predstavuje obdobu predchádzajúceho ustanovenia, avšak vzťahuje 
 
 Odseky 3 až 5 opäť zavádzajú princíp pomerného zníženia vymáhanej sumy a jej vrátenia pri dodatočnom splnení záväzku zotrvania, symetricky k mechanizmu v § 25. Odseky 6 a 7 potom riešia osobitnú situáciu vojaka, ktorý je po skončení prípravnej služby vymenovaný do dočasnej štátnej služby podľa § 28 ods. 2 (teda vojaka vylúčeného zo štúdia alebo ktorý štúdium riadne neskončil, resp. ho zanechal, a je napriek tomu vymenovaný do dočasnej služby na tri roky pri súčasnom povýšení na vojaka 2. stupňa) - takémuto vojakovi sa povinnosť uhradiť náklady na vysokoškolské štúdium nevzťahuje, ak v dočasnej službe zotrvá tri roky, ale ak ani túto skrátenú, trojročnú dobu nesplní z dôvodov na jeho strane, povinnosť úhrady (pomerne znížená) mu vznikne. Táto konštrukcia zabezpečuje, že aj vojak, ktorého vysokoškolská kariéra sa neúspešne skončila, má motiváciu zotrvať v službe aspoň po primerane skrátenú dobu, inak sa vystavuje čiastočnej zodpovednosti za vynaložené náklady. Odsek 8 zveruje určenie konkrétnej sumy nákladov a spôsobu výpočtu zníženia služobnému predpisu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8Sžk/17/2021](https://obcan.justice.sk/content/public/item/bcddab17-afbb-48ba-b1dc-67dc8b94bef1) — 27. 9. 2023, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-8Sžk-17-2021.md)
+  > „v prípade rozhodovania o znížení výšky nákladov na štúdium tak prvostupňový orgán, ako aj žalovaný disponujú vlastnou správnou úvahou, ktorej výsledkom môže, ale nemusí byť zníženie predmetných nákladov.“
+  *Poznámka:* Rozhodnutie vychádza zo znenia § 26 ods. 4, ktoré zníženie nákladov viazalo na odôvodnené prípady možného zhoršenia sociálnej situácie vojaka; aktuálne znenie túto podmienku neuvádza.
+
 ### § 27
 
 **Doslovné znenie:**

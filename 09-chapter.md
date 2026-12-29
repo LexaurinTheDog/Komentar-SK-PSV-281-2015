@@ -533,6 +533,11 @@ Paragraf 219 vymedzuje vzťah konaní podľa zákona o štátnej službe profesi
 
 Odseky 2 až 4 postupne vylučujú aplikáciu konkrétnych, presne vymenovaných ustanovení Správneho poriadku pre tri okruhy konaní - konanie vo veciach služobného pomeru podľa § 91 ods. 1 písm. a) až c) a ods. 2 (najširšia výluka, zahŕňajúca aj základné ustanovenia a takmer celú procesnú časť Správneho poriadku), konanie vo veciach služobného pomeru podľa § 91 ods. 1 písm. d) (užšia, no stále rozsiahla výluka) a disciplinárne konanie podľa § 141 až 147 a § 150 (vlastná, špecificky prispôsobená kombinácia vylúčených ustanovení). Táto diferenciácia odráža skutočnosť, že zákon o štátnej službe profesionálnych vojakov obsahuje pre každý z týchto typov konaní vlastnú, dostatočne komplexnú procesnú úpravu, ktorá nahrádza zodpovedajúce inštitúty Správneho poriadku (lehoty, doručovanie, odvolacie konanie a podobne), takže ponechanie súbežnej platnosti oboch úprav by viedlo ku kolíziám. Odsek 5 ide ešte ďalej a úplne vylučuje aplikáciu Správneho poriadku pre konanie vo veciach služobného hodnotenia a konanie o náhrade škody, ktoré tak podliehajú výlučne vlastnému procesnému režimu zákona o štátnej službe. Odsek 6 napokon vylučuje Správny poriadok aj pre konanie vojenského ombudsmana pri prešetrovaní podozrenia z porušenia základných práv a slobôd vojakov, čo zodpovedá osobitnej, skôr vyšetrovacej než rozhodovacej povahe tohto inštitútu, ktorý nekončí klasickým správnym rozhodnutím.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/132/2023](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f) — 30. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-132-2023.md)
+  > „Kasačný súd však za dostatočný považuje odkaz správneho súdu na nález sp. zn. II. ÚS 360/2022, ktorý sa týkal práve prieskumu personálneho rozkazu č. 42. Ústavný súd v ňom akceptoval jeho vylúčenie zo súdneho prieskumu a za jediný prostriedok nápravy považoval jeho preskúvanie mimo odvolacieho konania podľa § 219 ods. 2 zákona č. 281/2015 Z. z.“
+
 ### § 220
 
 Osobitné spôsoby vykazovania údajov

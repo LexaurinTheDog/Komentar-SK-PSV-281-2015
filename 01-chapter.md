@@ -339,6 +339,13 @@ Odsek 2 vymedzuje všeobecnú vecnú pôsobnosť služobného úradu — konanie
 
 Odsek 4 predstavuje osobitnú a procesne posilnenú ochranu profesionálnych vojakov, ktorí sú oznamovateľmi kriminality alebo inej protispoločenskej činnosti — pri rozhodovaní o prepustení takéhoto vojaka z taxatívne vymenovaných dôvodov je potrebný predchádzajúci súhlas príslušného orgánu podľa osobitného predpisu (ktorým je spravidla orgán príslušný podľa zákona o ochrane oznamovateľov protispoločenskej činnosti). Táto konštrukcia má zabrániť účelovému prepúšťaniu oznamovateľov ako forme odvetného opatrenia a dopĺňa všeobecný zákaz postihovania podľa § 4 ods. 5 o konkrétny procesný mechanizmus predbežnej kontroly. Odsek 5 napokon splnomocňuje služobný predpis na bližšie určenie jednotlivých služobných úradov v rámci ozbrojených síl podľa odseku 1 písm. b), čo umožňuje flexibilnejšiu vnútornú organizáciu bez potreby zásahu do textu samotného zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Asan/4/2021](https://obcan.justice.sk/content/public/item/001aeb34-0214-49e6-8987-066b3340e7d6) — 16. 6. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-6Asan-4-2021.md)
+  > „Tieto služobné úrady boli vytvorené v súlade s § 6 ods. 1 písm. b/ zákona č. 281/2015 Z. z., keď služobný úrad na účely tohto zákona je organizačná zložka Ozbrojených síl Slovenskej republiky, na ktorej čele je náčelník generálneho štábu, ktorého kompetencie sú vymedzené v čl. 4 tohto služobného predpisu.“
+  >
+  > „Kasačný súd je toho názoru, že správny súd postupoval správne, keď konal a rozhodol vo veci prieskumu rozhodnutia, ktoré vydal náčelník generálneho štábu a pokiaľ označil za žalovaného generálny štáb ozbrojených síl, tak označil subjekt - správny orgán, ktorý vo veci konal a rozhodol a za ktorý je kompetentný konať (za generálny štáb ozbrojených síl) náčelník generálneho štábu.“
+
 ### § 7
 
 **Doslovné znenie:**

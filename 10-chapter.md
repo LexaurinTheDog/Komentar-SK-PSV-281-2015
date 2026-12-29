@@ -186,6 +186,12 @@ Paragraf 228 upravuje procesné intertemporálne pravidlá pre konania a nároky
 
 Odsek 3 rieši hmotnoprávnu stránku - nároky vzniknuté zo služobného pomeru pred účinnosťou zákona a s nimi súvisiace právne úkony sa posudzujú podľa doterajších predpisov, pričom to isté platí aj pre lehoty, ktoré začali plynúť pred účinnosťou zákona (teda takéto lehoty sa neprerušujú ani neupravujú podľa nových pravidiel, ale plynú ďalej podľa pôvodného režimu). Odsek 4 upravuje osobitnú situáciu, keď bol personálny rozkaz vydaný ešte podľa starých predpisov, ale bol právoplatne zrušený až po nadobudnutí účinnosti nového zákona - v takom prípade vojakovi patria nároky už podľa nového zákona, čo má logiku v tom, že zrušenie rozkazu vytvára nový právny stav, ktorý treba riešiť podľa aktuálne platnej úpravy, keďže starý rozkaz už neexistuje ako právny titul. Odsek 5 napokon rozširuje zásadu procesnej kontinuity z odseku 1 aj na disciplinárne konanie, konanie o priestupkoch a konanie o náhrade škody začaté pred účinnosťou zákona a k rozhodnému dňu neskončené - aj tieto špecifické typy konaní sa dokončia podľa doterajších predpisov, čím sa zabezpečuje jednotný procesný režim pre celú škálu konaní vo veciach služobného pomeru rozbehnutých za platnosti starého zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/120/2023](https://obcan.justice.sk/content/public/item/27565417-091c-4368-81dc-9b0044203a75) — 22. 2. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-120-2023.md)
+  > „Pokiaľ sa tak nestane, zákon v ustanovení § 159 ods. 9 zákona č. 346/2005 Z.z. (v spojení s § 228 ods. 3 zákona č. 281/2015 Z.z.) ukladá povinnosť profesionálnemu vojakovi, ktorého služobný pomer sa skončí pred uplynutím doby určenej podľa § 21 ods. 1 vrátiť služobnému úradu poskytnutý aktivačný príspevok alebo jeho pomernú časť.“
+  *Poznámka:* Rozhodnutie aplikuje § 228 ods. 3 na povinnosť vrátiť aktivačný príspevok priznaný podľa zákona č. 346/2005 Z. z.
+
 ### § 229
 
 **Doslovné znenie:**

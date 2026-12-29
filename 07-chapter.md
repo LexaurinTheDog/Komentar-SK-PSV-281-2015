@@ -335,6 +335,11 @@ Paragraf 142 upravuje hmotnoprávne a procesné zásady rozhodovania v disciplin
 
 Odsek 4 objasňuje vzťah disciplinárnej zodpovednosti k zodpovednosti za škodu - uložením disciplinárneho opatrenia nie je vojak zbavený povinnosti nahradiť škodu, ktorú previnením spôsobil; ide teda o kumulatívne, nie alternatívne druhy zodpovednosti. Odsek 5 zakotvuje zásadu ne bis in idem vo vzťahu k súdnemu trestaniu - ak bol vojak za ten istý skutok už odsúdený súdom, disciplinárne opatrenie mu nemožno uložiť, a ak už bolo uložené skôr, zruší sa; ak pritom zrušené opatrenie spočívajúce v znížení platu nebolo započítané do trestu uloženého súdom, nevyplatená časť platu sa vojakovi dodatočne doplatí, čím sa predchádza jeho neodôvodnenému dvojitému postihu. Odsek 6 napokon zveruje ministrovi mimoriadnu právomoc nariadiť neprerokovanie previnení, upustenie od výkonu (zvyšku) uložených opatrení alebo hromadné zahladenie disciplinárnych opatrení - ide o obdobu amnestie v disciplinárnej oblasti, ktorá môže byť využitá napríklad pri významných výročiach alebo pri plošnej revízii disciplinárnej praxe.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Tdo/70/2019](https://www.nsud.sk/data/att/494/505933.b85603.pdf) — 13. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Tdo-70-2019.md)
+  > „Čo sa týka § 142 ods. 5 zákona č. 281/2015 Z. z. o štátnej službe profesionálnych vojakov, k tomu dovolací súd poznamenáva, že tvorí súčasť ustanovení (§ 141 až § 147), ktorými sa upravuje disciplinárne konanie týkajúce sa disciplinárnych previnení profesionálnych vojakov. Dotknuté ustanovenie precizuje procesné pravidlá vzťahujúce sa na rozhodovanie o disciplinárnom opatrení, vrátane uplatňovania zásady ne bis in idem s prednosťou súdneho rozhodnutia. Povaha tohto ustanovenia je rovnako procesná, a preto námietky spojené s jeho použitím nemôžu naplniť dovolací dôvod podľa § 371 ods. 1 písm. i) Trestného poriadku.“
+
 ### § 143
 
 **Doslovné znenie:**
@@ -386,6 +391,11 @@ Odsek 3 vymenúva podklady, na ktoré odvolací orgán pri rozhodovaní prihliad
 Paragraf 145 upravuje samotné rozhodnutie odvolacieho orgánu o odvolaní proti disciplinárnemu rozkazu. Odsek 1 stanovuje poriadkovú lehotu na rozhodnutie - spravidla sedem dní, najneskôr však jeden mesiac od doručenia stanoviska komisie, čo nadväzuje na rýchly procesný rámec celého odvolacieho konania podľa predchádzajúceho paragrafu. Odsek 2 vymedzuje tri možné výsledky rozhodnutia - zmenu rozkazu, jeho zrušenie, alebo zamietnutie odvolania a potvrdenie rozkazu, pričom voľba medzi nimi závisí od toho, či sú na zmenu alebo zrušenie dôvody. Odsek 3 dopĺňa štvrtú alternatívu - kasačné zrušenie s vrátením veci veliteľovi na nové konanie, ktoré je vhodné najmä z dôvodov rýchlosti alebo hospodárnosti konania (napríklad ak treba vykonať rozsiahlejšie dokazovanie na prvostupňovej úrovni); v takom prípade je veliteľ viazaný právnym názorom odvolacieho orgánu, čo zabezpečuje, že sa v novom konaní nezopakuje rovnaká vada.
 
 Odsek 4 vylučuje ďalší opravný prostriedok proti rozhodnutiu o odvolaní, čím sa uzatvára vnútroorganizačný (administratívny) opravný systém - rozhodnutie odvolacieho orgánu je konečné v rámci disciplinárneho konania podľa tohto zákona (súdne preskúmanie tým nie je dotknuté, ak ho pripúšťajú všeobecné predpisy o správnom súdnictve). Odsek 5 vyžaduje doručenie rozhodnutia tak vojakovi, ktorý sa odvolal, ako aj veliteľovi, ktorý pôvodný rozkaz vydal, čím sa zabezpečuje informovanosť oboch strán konania. Odsek 6 napokon rozširuje pôsobnosť ustanovení o prerušení disciplinárneho konania (§ 146) a o jeho zastavení (§ 147) primerane aj na odvolacie konanie, čím sa predchádza duplicite úpravy a zabezpečuje sa jednotný procesný režim pre obe štádiá konania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/127/2023](https://obcan.justice.sk/content/public/item/766a01ee-4038-44c7-bc18-aef909741f6d) — 27. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-127-2023.md)
+  > „Ďalej najvyšší správny súd uvádza, že aj v prípade, ak by krajský súd pristúpil k zrušeniu výlučne druhostupňového správneho rozhodnutia s tým, že aj prvostupňové správne rozhodnutie by bolo zaťažené vadou nezákonnosti, potom druhostupňový správny orgán vo veci viazaný právnym názorom súdu (§ 191 ods. 6 SSP) by mal zrušiť prvostupňové správne rozhodnutie a vec vrátiť veliteľovi, ktorý ho vydal, na ďalšie konanie a nové rozhodnutie, samozrejme za predpokladu, že takýto postup by bol vhodnejší najmä z dôvodov rýchlosti alebo hospodárnosti samotného personálneho konania, čo vo svojej podstate je vyjadrením myšlienky, že prvostupňové a druhostupňové správne konanie tvorí jeden celok (pozri § 145 ods. 3 zákona č. 281/2015 Z.z.).“
 
 ### § 146
 
