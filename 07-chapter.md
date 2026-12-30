@@ -130,6 +130,11 @@ Paragraf 133 taxatívne vymenúva základné práva profesionálneho vojaka, kto
 
 Odsek 2 upravuje osobitné právo na bezplatné ubytovanie, ktoré patrí vojakovi v troch konkrétnych situáciách - počas prípravnej štátnej služby v mieste jej výkonu (s výnimkou obdobia zaradenia do neplatenej zálohy, kedy vojak fakticky službu nevykonáva), počas vyslania na plnenie úloh mimo územia Slovenskej republiky alebo pri plnení úloh v inom mieste postihnutom ozbrojeným konfliktom, a počas preventívnej rehabilitácie v mieste jej výkonu. Spoločným menovateľom všetkých troch situácií je dočasná zmena obvyklého miesta výkonu štátnej služby z dôvodov na strane služobného úradu, pri ktorej by bolo neprimerané zaťažovať vojaka nákladmi na ubytovanie - ide preto o kompenzačný nárok, ktorý dopĺňa všeobecnejší systém náhrad spojených so služobnými cestami a vyslaniami upravený v ďalších ustanoveniach zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [5Sžk/19/2020](https://obcan.justice.sk/content/public/item/7660ef4c-7bfd-4209-8549-f9e2033eb9e7) — 18. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Sžk-19-2020.md)
+  > „Zo žiadneho ustanovenia zákona č. 9/2010 Z. z. nemožno vyvodiť subjektívne právo podávateľa sťažnosti na to, aby na základe jej prešetrenia orgán verejnej správy vydal akékoľvek správne akty, ktoré by zrušili alebo zmenili už skôr vydané akty tých istých alebo iných orgánov verejnej správy. Takéto subjektívne právo sa nespája ani so sťažnosťami podávanými profesionálnymi vojakmi v zmysle citovaných § 133 ods. 1 písm. h) zákona č. 281/2015 Z. z. Profesionálnemu vojakovi tak ani zákon č. 9/ 2010 Z. z., ani zákon č. 281/2015 Z. z. nepriznávajú subjektívne právo na to, aby na základe jeho sťažnosti služobný úrad alebo hlavný služobný úrad zmenili, resp. upravili výšku alebo zloženie jeho služobného platu, ani na to, aby takúto zmenu či úpravu nariadili vykonať podriadenému služobnému úradu.“
+
 ### § 134
 
 Základné povinnosti profesionálneho vojaka
@@ -355,6 +360,11 @@ Odsek 4 objasňuje vzťah disciplinárnej zodpovednosti k zodpovednosti za škod
 Paragraf 143 upravuje odvolanie ako riadny opravný prostriedok proti disciplinárnemu rozkazu vydanému v (riadnom) disciplinárnom konaní. Odsek 1 stanovuje sedemdňovú odvolaciu lehotu plynúcu od doručenia rozkazu, pričom odvolanie sa podáva u veliteľa, ktorý rozkaz vydal (nie priamo u odvolacieho orgánu) - ide o typický devolutívny model, kde prvostupňový orgán najprv dostane možnosť sám o odvolaní rozhodnúť. Odsek 2 upravuje tento autoremedurný mechanizmus - ak veliteľ odvolaniu v plnom rozsahu vyhovie, môže o ňom rozhodnúť sám bez postúpenia vyššiemu orgánu; ak mu nevyhovie v plnom rozsahu, je povinný do siedmich dní odvolanie postúpiť odvolaciemu orgánu spolu s napadnutým rozkazom a svojím písomným stanoviskom, čím sa zabezpečuje, že odvolací orgán dostane kompletný podklad na rozhodnutie.
 
 Odsek 3 stanovuje, že disciplinárny rozkaz, proti ktorému sa nemožno odvolať (napríklad preto, že odvolacia lehota márne uplynula, alebo v prípadoch, kde zákon odvolanie výslovne vylučuje), je právoplatný. Odsek 4 upravuje vykonateľnosť prísnejšieho z dvoch disciplinárnych opatrení - rozkaz o znížení služobného platu podľa § 139 ods. 1 písm. b) je vykonateľný až dňom nadobudnutia právoplatnosti, teda nemožno ho vykonávať (vykonávať zrážky zo služobného platu) skôr, než uplynie odvolacia lehota, prípadne než je o odvolaní právoplatne rozhodnuté - ide o ochranu vojaka pred predčasným zásahom do jeho príjmu ešte pred definitívnym vyriešením veci.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/52/2025](https://obcan.justice.sk/content/public/item/2fd948ec-62ca-49e5-9af9-ce4413f0f0cd) — 30. 9. 2025, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-52-2025.md)
+  > „Podľa § 143 ods. 1 zákona č. 281/2015 Z. z. mohol žalobca ako profesionálny vojak podať proti disciplinárnemu rozkazu odvolanie a rozhodnutie odvolacieho orgánu mohol napadnúť správnou žalobou, pretože nie je vylúčené zo súdneho prieskumu (porov. napr. rozsudky tun. súdu sp. zn. 6 Ssk 5/2025 alebo 6 Ssk 10/2023). Ak disciplinárny rozkaz bolo možné samostatne preskúmať, nemôže ho podľa cit. § 27 ods. 1 SSP preskúmavať správny súd v konaní, v ktorom bolo vydané naň nadväzujúce rozhodnutie.“
 
 ### § 144
 

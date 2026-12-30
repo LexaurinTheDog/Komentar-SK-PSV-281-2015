@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [281/2015 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2015/281/)
 
-Vyťažených bolo 22 judikatúrnych téz z 16 miestnych rozhodnutí.
+Vyťažených bolo 25 judikatúrnych téz z 18 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -45,11 +45,6 @@ Vyťažených bolo 22 judikatúrnych téz z 16 miestnych rozhodnutí.
   >
   > „Vyčlenením na plnenie úloh Vojenského spravodajstva v zmysle § 71 zákona č. 281/2015 Z. z. sa potom práve určuje, ktorý zamestnanec bude tieto zásadné úlohy v prospech Slovenskej republiky plniť. Ich plnenie si vyžaduje osobitné puto dôvery a loajality medzi štátom a osobou, ktorá ich vykonáva. Skončením vyčlenenia sa potom zamestnancovi odníma ich plnenie. Vyčlenenie a jeho zrušenie sa tak týka priamo výkonu verejnej moci a osobitného puta, v dôsledku čoho je splnená aj druhá podmienka testu veci Vilho Eskelinen (porov. podobne rozhodnutie ESĽP z 18. novembra 2014, Spulis a Vaškevičs proti Litve, sťažnosť č. 2631/10 a 12253/10).“
 
-### [§ 77](04-chapter.md)
-
-- *NSS SR* [7Ssk/69/2023](judikatura/NSS-SR-7Ssk-69-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/8e818599-61a5-4832-be8e-5f9afb4187aa)) — 28. 5. 2024, rozsudok, citovaná pasáž
-  > „Tunajší súd už v rozsudku sp. zn. 1 Asan 12/2020 dospel k právnemu záveru, že uvedené ustanovenie spája zákaz požitia alkoholických nápojov alternatívne s dvoma skutočnosťami: so služobným časom profesionálneho vojaka alebo s trvaním vyslania na plnenie úloh mimo územia Slovenskej republiky. Z výslovného rozlíšenia týchto dvoch skutočností vyplýva, že slovné spojenia „služobný čas“ a „počas vyslania na plnenie úloh mimo územia Slovenskej republiky“ nemôžu mať rovnaký obsah, ani rozsah. Vyslanie na plnenie úloh mimo územia Slovenskej republiky je samostatne upravené v tretej časti druhej hlavy („Zmeny v služobnom pomere“) deviatom oddiele („Plnenie úloh mimo územia Slovenskej republiky“) cit. zákona.“
-
 ### [§ 83](05-chapter.md)
 
 - *NSS SR* [6Ssk/76/2025](judikatura/NSS-SR-6Ssk-76-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/8df24188-940f-428c-a940-7933bc4fdf4b)) — 25. 3. 2026, rozsudok, citovaná pasáž
@@ -66,6 +61,11 @@ Vyťažených bolo 22 judikatúrnych téz z 16 miestnych rozhodnutí.
   >
   > „Možno sa stotožniť so záverom správnych orgánov, že služobný čas počas vyslania mimo územia Slovenskej republiky zahŕňa jednak reálny výkon štátnej služby, v rámci ktorého profesionálny vojak reálne vykonáva štátnu službu a je plne k dispozícií služobnému úradu, ako aj obdobie času mimo služby, kedy profesionálny vojak štátnu službu reálne nevykonáva, pričom vo vzťahu k jeho osobe môžu byť realizované zákonné inštitúty ako napríklad čerpanie dovolenky, osobného voľna a pod.“
 
+### [§ 133](07-chapter.md)
+
+- *NSS SR* [5Sžk/19/2020](judikatura/NSS-SR-5Sžk-19-2020.md) ([plný text](https://obcan.justice.sk/content/public/item/7660ef4c-7bfd-4209-8549-f9e2033eb9e7)) — 18. 5. 2022, uznesenie, citovaná pasáž
+  > „Zo žiadneho ustanovenia zákona č. 9/2010 Z. z. nemožno vyvodiť subjektívne právo podávateľa sťažnosti na to, aby na základe jej prešetrenia orgán verejnej správy vydal akékoľvek správne akty, ktoré by zrušili alebo zmenili už skôr vydané akty tých istých alebo iných orgánov verejnej správy. Takéto subjektívne právo sa nespája ani so sťažnosťami podávanými profesionálnymi vojakmi v zmysle citovaných § 133 ods. 1 písm. h) zákona č. 281/2015 Z. z. Profesionálnemu vojakovi tak ani zákon č. 9/ 2010 Z. z., ani zákon č. 281/2015 Z. z. nepriznávajú subjektívne právo na to, aby na základe jeho sťažnosti služobný úrad alebo hlavný služobný úrad zmenili, resp. upravili výšku alebo zloženie jeho služobného platu, ani na to, aby takúto zmenu či úpravu nariadili vykonať podriadenému služobnému úradu.“
+
 ### [§ 134](07-chapter.md)
 
 - *NS SR* [4Asan/12/2019](judikatura/NS-SR-4Asan-12-2019.md) ([plný text](https://www.nsud.sk/data/att/b1e/515810.8935b0.pdf)) — 4. 2. 2020, rozsudok, citovaná pasáž
@@ -78,10 +78,17 @@ Vyťažených bolo 22 judikatúrnych téz z 16 miestnych rozhodnutí.
 - *NS SR* [6Tdo/70/2019](judikatura/NS-SR-6Tdo-70-2019.md) ([plný text](https://www.nsud.sk/data/att/494/505933.b85603.pdf)) — 13. 1. 2021, uznesenie, citovaná pasáž
   > „Čo sa týka § 142 ods. 5 zákona č. 281/2015 Z. z. o štátnej službe profesionálnych vojakov, k tomu dovolací súd poznamenáva, že tvorí súčasť ustanovení (§ 141 až § 147), ktorými sa upravuje disciplinárne konanie týkajúce sa disciplinárnych previnení profesionálnych vojakov. Dotknuté ustanovenie precizuje procesné pravidlá vzťahujúce sa na rozhodovanie o disciplinárnom opatrení, vrátane uplatňovania zásady ne bis in idem s prednosťou súdneho rozhodnutia. Povaha tohto ustanovenia je rovnako procesná, a preto námietky spojené s jeho použitím nemôžu naplniť dovolací dôvod podľa § 371 ods. 1 písm. i) Trestného poriadku.“
 
-### [§ 145](07-chapter.md)
+### [§ 143](07-chapter.md)
 
-- *NSS SR* [6Ssk/127/2023](judikatura/NSS-SR-6Ssk-127-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/766a01ee-4038-44c7-bc18-aef909741f6d)) — 27. 9. 2023, uznesenie, citovaná pasáž
-  > „Ďalej najvyšší správny súd uvádza, že aj v prípade, ak by krajský súd pristúpil k zrušeniu výlučne druhostupňového správneho rozhodnutia s tým, že aj prvostupňové správne rozhodnutie by bolo zaťažené vadou nezákonnosti, potom druhostupňový správny orgán vo veci viazaný právnym názorom súdu (§ 191 ods. 6 SSP) by mal zrušiť prvostupňové správne rozhodnutie a vec vrátiť veliteľovi, ktorý ho vydal, na ďalšie konanie a nové rozhodnutie, samozrejme za predpokladu, že takýto postup by bol vhodnejší najmä z dôvodov rýchlosti alebo hospodárnosti samotného personálneho konania, čo vo svojej podstate je vyjadrením myšlienky, že prvostupňové a druhostupňové správne konanie tvorí jeden celok (pozri § 145 ods. 3 zákona č. 281/2015 Z.z.).“
+- *NSS SR* [7Ssk/52/2025](judikatura/NSS-SR-7Ssk-52-2025.md) ([plný text](https://obcan.justice.sk/content/public/item/2fd948ec-62ca-49e5-9af9-ce4413f0f0cd)) — 30. 9. 2025, rozsudok, citovaná pasáž
+  > „Podľa § 143 ods. 1 zákona č. 281/2015 Z. z. mohol žalobca ako profesionálny vojak podať proti disciplinárnemu rozkazu odvolanie a rozhodnutie odvolacieho orgánu mohol napadnúť správnou žalobou, pretože nie je vylúčené zo súdneho prieskumu (porov. napr. rozsudky tun. súdu sp. zn. 6 Ssk 5/2025 alebo 6 Ssk 10/2023). Ak disciplinárny rozkaz bolo možné samostatne preskúmať, nemôže ho podľa cit. § 27 ods. 1 SSP preskúmavať správny súd v konaní, v ktorom bolo vydané naň nadväzujúce rozhodnutie.“
+
+### [§ 156](08-chapter.md)
+
+- *NSS SR* [7Ssk/132/2023](judikatura/NSS-SR-7Ssk-132-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f)) — 30. 4. 2024, uznesenie, citovaná pasáž
+  > „Ustanovenia § 156 až 165 zákona č. 281/2015 Z. z., ktoré upravujú platové pomery profesionálnych vojakov, nezaručujú žiaden osobitný plat pri vyčlenení na plnenie úloh Vojenského spravodajstva. Len ustanovenie § 157 ods. 2 a 4 pripúšťa v týchto prípadoch čiastočne odlišný postup pri zvýšení funkčnej tarify, nie však nárok naň.“
+  >
+  > „Z judikatúry ústavného súdu možno vyvodiť, že za majetok (majetkové právo) podľa čl. 20 ods. 1 ústavy možno považovať zákonom ustanovený plat spojený s určitou funkciou a zníženie takto zaručeného platu môže byť zásahom doň, resp. zásahom do legitímneho očakávania v zmysle čl. 1 dodatkového protokolu k Dohovoru o ochrane ľudských práv a základných slobôd (porov. nález sp. zn. PL. ÚS 8/2017). Toto majetkové právo, resp. legitímne očakávanie na získanie majetku, je však chránené len počas výkonu funkcie, s ktorou je spojené.“
 
 ### [§ 157](08-chapter.md)
 
@@ -110,6 +117,11 @@ Vyťažených bolo 22 judikatúrnych téz z 16 miestnych rozhodnutí.
   >
   > „V prerokúvanej veci kasačný súd konštatuje, že vylúčenie dotknutého personálneho rozkazu spod súdneho prieskumu je výslovne ustanovené v cit. § 91 ods. 10 zákona č. 281/ 2015 Z. z., takže prvá podmienka testu z veci Vilho Eskelinen je splnená.“
 
+### [§ 77](04-chapter.md)
+
+- *NSS SR* [7Ssk/69/2023](judikatura/NSS-SR-7Ssk-69-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/8e818599-61a5-4832-be8e-5f9afb4187aa)) — 28. 5. 2024, rozsudok, citovaná pasáž
+  > „Tunajší súd už v rozsudku sp. zn. 1 Asan 12/2020 dospel k právnemu záveru, že uvedené ustanovenie spája zákaz požitia alkoholických nápojov alternatívne s dvoma skutočnosťami: so služobným časom profesionálneho vojaka alebo s trvaním vyslania na plnenie úloh mimo územia Slovenskej republiky. Z výslovného rozlíšenia týchto dvoch skutočností vyplýva, že slovné spojenia „služobný čas“ a „počas vyslania na plnenie úloh mimo územia Slovenskej republiky“ nemôžu mať rovnaký obsah, ani rozsah. Vyslanie na plnenie úloh mimo územia Slovenskej republiky je samostatne upravené v tretej časti druhej hlavy („Zmeny v služobnom pomere“) deviatom oddiele („Plnenie úloh mimo územia Slovenskej republiky“) cit. zákona.“
+
 ### [§ 92](05-chapter.md)
 
 - *NS SR* [4Asan/12/2019](judikatura/NS-SR-4Asan-12-2019.md) ([plný text](https://www.nsud.sk/data/att/b1e/515810.8935b0.pdf)) — 4. 2. 2020, rozsudok, citovaná pasáž
@@ -121,3 +133,8 @@ Vyťažených bolo 22 judikatúrnych téz z 16 miestnych rozhodnutí.
 
 - *NSS SR* [6Ssk/160/2023](judikatura/NSS-SR-6Ssk-160-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/30ef96bc-111a-4435-bbbc-41582eb997b0)) — 30. 7. 2024, rozsudok, citovaná pasáž
   > „Slovné spojenie „zistil dôvod“ nemožno automaticky stotožňovať so skutočnosťou, kedy došlo k spáchaniu skutku, nakoľko dôvod na prepustenie zo služobného pomeru profesionálneho vojaka musí byť dostatočne jasný a preukázaný, a teda vychádzajúci z dostatočného množstva informácií, na základe ktorých možno bezpečne ustáliť dôvod na prepustenie profesionálneho vojaka zo služobného pomeru. Nie vždy totiž už v čase spáchania skutku má veliteľ, navyše ako jediný subjekt oprávnený na spracovanie a podanie návrhu na prepustenie podľa § 93 ods. 1 písm. b/ zákona č. 281/ 2015 Z.z., k dispozícií z hľadiska kvalitatívneho také penzum informácií, ktoré mu nebránia spracovať a podať príslušný návrh.“
+
+### [§ 145](07-chapter.md)
+
+- *NSS SR* [6Ssk/127/2023](judikatura/NSS-SR-6Ssk-127-2023.md) ([plný text](https://obcan.justice.sk/content/public/item/766a01ee-4038-44c7-bc18-aef909741f6d)) — 27. 9. 2023, uznesenie, citovaná pasáž
+  > „Ďalej najvyšší správny súd uvádza, že aj v prípade, ak by krajský súd pristúpil k zrušeniu výlučne druhostupňového správneho rozhodnutia s tým, že aj prvostupňové správne rozhodnutie by bolo zaťažené vadou nezákonnosti, potom druhostupňový správny orgán vo veci viazaný právnym názorom súdu (§ 191 ods. 6 SSP) by mal zrušiť prvostupňové správne rozhodnutie a vec vrátiť veliteľovi, ktorý ho vydal, na ďalšie konanie a nové rozhodnutie, samozrejme za predpokladu, že takýto postup by bol vhodnejší najmä z dôvodov rýchlosti alebo hospodárnosti samotného personálneho konania, čo vo svojej podstate je vyjadrením myšlienky, že prvostupňové a druhostupňové správne konanie tvorí jeden celok (pozri § 145 ods. 3 zákona č. 281/2015 Z.z.).“

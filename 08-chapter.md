@@ -70,6 +70,13 @@ Odsek 2 zavádza legislatívnu skratku "služobný plat", ktorá je odlišná od
 
 Odsek 3 obsahuje dôležité paušalizačné pravidlo - služobný plat je stanovený tak, že už zohľadňuje výkon štátnej služby v noci, cez víkendy, počas sviatkov a v obmedzenom rozsahu nadčasu (do päť hodín týždenne), ako aj služobnú pohotovosť. Z toho vyplýva, že profesionálnemu vojakovi za tieto formy výkonu služby v rozsahu paušalizovanom zákonom nevzniká osobitný nárok na príplatok nad rámec služobného platu - odlišný režim platí až pre nadčas presahujúci päť hodín týždenne, ktorý je samostatne upravený v § 177. Odsek 4 napokon určuje časový moment vzniku nároku na služobný plat - odo dňa ustanovenia alebo vymenovania do funkcie, čím sa nárok na plat viaže na faktický okamih nástupu do konkrétnej funkcie, nie na skorší okamih vzniku štátnozamestnaneckého pomeru ako takého.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/132/2023](https://obcan.justice.sk/content/public/item/bf7dd39a-8f34-41ec-bff4-414eff3f277f) — 30. 4. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-132-2023.md)
+  > „Ustanovenia § 156 až 165 zákona č. 281/2015 Z. z., ktoré upravujú platové pomery profesionálnych vojakov, nezaručujú žiaden osobitný plat pri vyčlenení na plnenie úloh Vojenského spravodajstva. Len ustanovenie § 157 ods. 2 a 4 pripúšťa v týchto prípadoch čiastočne odlišný postup pri zvýšení funkčnej tarify, nie však nárok naň.“
+  >
+  > „Z judikatúry ústavného súdu možno vyvodiť, že za majetok (majetkové právo) podľa čl. 20 ods. 1 ústavy možno považovať zákonom ustanovený plat spojený s určitou funkciou a zníženie takto zaručeného platu môže byť zásahom doň, resp. zásahom do legitímneho očakávania v zmysle čl. 1 dodatkového protokolu k Dohovoru o ochrane ľudských práv a základných slobôd (porov. nález sp. zn. PL. ÚS 8/2017). Toto majetkové právo, resp. legitímne očakávanie na získanie majetku, je však chránené len počas výkonu funkcie, s ktorou je spojené.“
+
 ### § 157
 
 **Doslovné znenie:**
