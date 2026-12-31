@@ -172,6 +172,10 @@ Majetkové priznanie
 - *NSS SR* [7Ssk/68/2023](https://obcan.justice.sk/content/public/item/e0433faa-b329-48f8-a598-5c21079efb43) — 28. 5. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-68-2023.md)
   > „Konštatuje teda, že zákaz podľa § 134 ods. 2 písm. c) zákona č. 281/2015 Z. z., teda zákaz požitia alkoholických nápojov počas vyslania na plnenie úloh mimo územia SR podľa § 77 ods. 1 písm. a) (čo je prípad žalobcu) sa vzťahuje na celú dobu vyslania, vrátane doby mimo služobného času (teda vrátane doby osobného voľna). 16. Ak teda vojak má túto základnú povinnosť nepožívať alkoholické nápoje počas celej doby vyslania mimo územia SR, rovnaká povinnosť ho zaťažuje aj čo sa týka podrobenia sa vyšetreniu na zistenie prítomnosti alkoholu v organizme. Uvedené vyplýva zo slovného spojenia v § 134 ods. 1 písm. n) zákona „v súvislosti s výkonom štátnej služby“, čo pri vojakovi vyslanom na plnenie úloh mimo územia SR znamená hocikedy počas vyslania.“
 
+**Prekrytie služobnej povinnosti s obžalobou.** Okresný súd pri porovnaní disciplinárneho rozkazu a obžaloby zistil, že obe rozhodujúce skutkové vety odkazovali na ten istý bod internej smernice o výkone služby. Chránený záujem na riadnom výkone služby podľa ods. 1 písm. a) sa podľa neho v tomto prípade prekrýval so záujmom chráneným § 408 ods. 1 Trestného zákona. Trestné stíhanie zastavil.
+
+*Okresný súd Prešov, uznesenie zo dňa 6. 9. 2018, [4Tv/1/2017](https://obcan.justice.sk/content/public/item/2dd6df22-9f0f-4530-9661-138130ec85c5), ECLI:SK:OSPO:2018:8117010115.12.*
+
 ### § 135
 
 **Doslovné znenie:**
@@ -258,6 +262,10 @@ Paragraf 139 vymenúva zoznam disciplinárnych opatrení, ktoré možno vojakovi
 
 Odsek 3 obsahuje osobitné pravidlo pre porušenie povinnosti absolvovať preskúšanie z pohybovej výkonnosti podľa § 134 ods. 1 písm. m) - za toto konkrétne previnenie zákon vylučuje voľbu medzi pokarhaním a znížením platu a priamo predpisuje uloženie prísnejšieho opatrenia, teda zníženia služobného platu; pri ostatných previneniach naopak platí zásada, že možno uložiť len jedno z dvoch opatrení (nie ich kombináciu). Odsek 4 rieši súbeh viacerých disciplinárnych previnení postihnutých znížením platu - tieto opatrenia sa nevykonávajú súbežne, ale postupne, vždy až po vykonaní predchádzajúceho, čo zabraňuje neprimeranému súbežnému kumulovanému zásahu do príjmu vojaka a súčasne zaisťuje, že každé opatrenie sa reálne a v plnom rozsahu vykoná.
 
+**Pokarhanie a účel sankcie.** Pri hodnotení povahy už uloženého pokarhania súd prihliadol aj na možnosť zníženia služobného platu v rámci disciplinárnych opatrení, na chránený záujem a na preventívny a represívny účel postihu. Nešlo o rozhodnutie o znížení platu. V konkrétnej veci považoval skorší disciplinárny postih za prekážku trestného stíhania.
+
+*Okresný súd Prešov, uznesenie zo dňa 6. 9. 2018, [4Tv/1/2017](https://obcan.justice.sk/content/public/item/2dd6df22-9f0f-4530-9661-138130ec85c5), ECLI:SK:OSPO:2018:8117010115.12.*
+
 ### § 139a
 
 Prerokovanie disciplinárneho previnenia
@@ -295,6 +303,10 @@ Paragraf 140 upravuje rozkazné konanie ako zjednodušenú formu disciplinárneh
 Odseky 4 a 5 zakotvujú opravný prostriedok osobitný pre rozkazné konanie - odpor. Vojak môže proti disciplinárnemu rozkazu podať odpor v lehote siedmich dní od doručenia, pričom jeho včasné podanie automaticky ruší vydaný rozkaz a vec sa presúva do riadneho disciplinárneho konania podľa nasledujúcich ustanovení. Zákon pri tom chráni vojaka pred zhoršením jeho postavenia v nadväzujúcom konaní zásadou zákazu reformatio in peius - nemožno mu uložiť iný (teda ani prísnejší) druh opatrenia, než aký bol uvedený v pôvodnom rozkaze, s výnimkou situácie, keď veliteľ v riadnom konaní upustí od uloženia opatrenia podľa § 139 ods. 2, alebo keď vyjdú najavo nové podstatné skutkové okolnosti, ktoré by odôvodňovali odlišné posúdenie veci. Odsek 5 napokon stanovuje, že ak vojak odpor v lehote nepodá, rozkaz nadobúda účinky právoplatného rozhodnutia - podanie odporu je teda jedinou cestou, ako zabrániť právoplatnosti rozkazu vydaného v tomto zjednodušenom konaní.
 
 Disciplinárne konanie
+
+**Spor o význam rozkazného konania.** Generálny prokurátor poukazoval na uloženie pokarhania bez začatia disciplinárneho konania. Obvinená argumentovala skrátenou formou postupu. Najvyšší súd odmietol dovolanie pre nenaplnenie dovolacích dôvodov a vecne nerozhodol, či konkrétny rozkaz zakladal prekážku ďalšieho stíhania.
+
+*NS SR, uznesenie zo dňa 13. 1. 2021, [6Tdo/70/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=122997), ECLI:SK:NSSR:2021:8117010115.1.*
 
 ### § 141
 
@@ -344,6 +356,14 @@ Odsek 4 objasňuje vzťah disciplinárnej zodpovednosti k zodpovednosti za škod
 
 - *NS SR* [6Tdo/70/2019](https://www.nsud.sk/data/att/494/505933.b85603.pdf) — 13. 1. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Tdo-70-2019.md)
   > „Čo sa týka § 142 ods. 5 zákona č. 281/2015 Z. z. o štátnej službe profesionálnych vojakov, k tomu dovolací súd poznamenáva, že tvorí súčasť ustanovení (§ 141 až § 147), ktorými sa upravuje disciplinárne konanie týkajúce sa disciplinárnych previnení profesionálnych vojakov. Dotknuté ustanovenie precizuje procesné pravidlá vzťahujúce sa na rozhodovanie o disciplinárnom opatrení, vrátane uplatňovania zásady ne bis in idem s prednosťou súdneho rozhodnutia. Povaha tohto ustanovenia je rovnako procesná, a preto námietky spojené s jeho použitím nemôžu naplniť dovolací dôvod podľa § 371 ods. 1 písm. i) Trestného poriadku.“
+
+**Kedy musí byť skoršie opatrenie zrušené.** Krajský súd pri výklade ods. 5 odmietol názor, že skoršie disciplinárne opatrenie zanikne samotnou právoplatnosťou odsudzujúceho rozsudku. Pri totožnosti skutku požadoval jeho predchádzajúce zrušenie. Keďže právoplatné pokarhanie zrušené nebolo, zamietol sťažnosť proti zastaveniu stíhania.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 26. 3. 2019, [23Tov/1/2019](https://obcan.justice.sk/content/public/item/de816fd9-ec5b-4e0a-9f10-d14038f622e0), ECLI:SK:KSTN:2019:8117010115.1.*
+
+**Procesná povaha ods. 5.** Najvyšší súd zaradil pravidlo o rozhodovaní o disciplinárnom opatrení medzi procesné ustanovenia. Výhrada k jeho použitiu preto nemohla založiť dovolací dôvod nesprávneho použitia hmotného práva podľa § 371 ods. 1 písm. i) Trestného poriadku. Správnosť záveru o prekážke ďalšieho stíhania vecne nepreskúmal.
+
+*NS SR, uznesenie zo dňa 13. 1. 2021, [6Tdo/70/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=122997), ECLI:SK:NSSR:2021:8117010115.1.*
 
 ### § 143
 
