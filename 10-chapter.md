@@ -100,6 +100,13 @@ Paragraf 223 predstavuje kľúčové ustanovenie chrániace legitímne očakáva
 
 Odsek 3 upravuje osobitnú, výhodnejšiu situáciu pre vojakov v najnižších hodnostiach (vojak 2. stupňa, slobodník) podľa § 222 ods. 5, ktorí už k 31. decembru 2015 dosiahli aspoň 16 rokov štátnej služby - títo vojaci automaticky, bez potreby vyjadrovať nesúhlas, zotrvávajú v režime starých pravidiel trvania služobného pomeru (bez kritéria dosiahnutia veku, keďže to už s ohľadom na dĺžku služby zrejme nie je rozhodujúce), opäť najneskôr do 30. júna 2016, ak rozhodujúca skutočnosť nastane skôr. Odsek 4 stanovuje pre oba tieto mechanizmy (odsek 1 a odsek 3) zásadu, že rozhodujúca je tá skutočnosť, ktorá u vojaka nastane skôr - ide o štandardné pravidlo konkurencie viacerých alternatívnych dôvodov skončenia trvania pomeru. Odsek 5 vylučuje pre vojakov s vyjadreným nesúhlasom aplikáciu § 29 (zrejme ustanovenia o niektorom aspekte trvania či zmeny pomeru podľa nového zákona) a širokého rozsahu § 44 až 49 (typicky ustanovenia o vymenúvaní a povyšovaní do vyšších vojenských hodností podľa nového zákona), čo logicky zodpovedá tomu, že títo vojaci zostávajú podriadení starému kariérnemu režimu. Odseky 6 a 7 napokon riešia osud vojakov, ktorí už vekovú hranicu podľa nového zákona dosiahli ku dňu jeho účinnosti (odsek 6), respektíve ju dosiahnu v prechodnom období od 1. marca do 30. júna 2016 (odsek 7) - ich služobný pomer sa v zásade predlžuje do uplynutia lehoty podľa § 21 ods. 12 starého zákona (odsek 6), respektíve do 31. júla 2016 (odsek 7), pokiaľ im nebude povolená výnimka z vekovej hranice podľa § 32 nového zákona, čím sa zabraňuje náhlemu a automatickému prepusteniu vojakov, ktorí by inak formálne prekročili novú vekovú hranicu už samotným nadobudnutím účinnosti zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžk/56/2018](https://obcan.justice.sk/content/public/item/7616e908-6971-4f0e-b8db-68888ed91420) — 22. 10. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžk-56-2018.md)
+  > „Prioritne musí kasačný súd vyjadriť súhlas s názorom krajského súdu, že ust. § 223 ods. 1 písm. a) zákona č. 281/2015 Z.z. neviaže dobu trvania (a skončenie) služobného pomeru profesionálneho vojaka na miesto jeho výkonu“
+  >
+  > „ale len na hodnosť a nie na jeho služobné zaradenie (vedúci starší dôstojník).“
+
 ### § 224
 
 **Doslovné znenie:**
